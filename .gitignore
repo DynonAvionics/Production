@@ -1,0 +1,9 @@
+.alpackages/
+.alcache/
+.altemplates/
+.snapshots/
+*.app
+.vscode/
+*.docx
+*.pdf
+*.xlsx
